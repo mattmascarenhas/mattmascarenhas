@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://mattmascarenhas.dev"><img src="https://img.shields.io/badge/mattmascarenhas.dev-0b0f19?style=flat-square&logo=googlechrome&logoColor=a78bfa" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/mattmascarenhas"><img src="https://img.shields.io/badge/LinkedIn-0b0f19?style=flat-square&logo=linkedin&logoColor=60a5fa" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mattmascarenhas"><img src="https://img.shields.io/badge/LinkedIn-0b0f19?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iIzYwQTVGQSIvPjx0ZXh0IHg9IjEyIiB5PSIxNyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMEIwRjE5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5pbjwvdGV4dD48L3N2Zz4%3D" alt="LinkedIn" /></a>
 <a href="mailto:mattmascarenhas7@gmail.com"><img src="https://img.shields.io/badge/E--mail-0b0f19?style=flat-square&logo=gmail&logoColor=22d3ee" alt="E-mail" /></a>
 <a href="https://instagram.com/mattmascarenhas"><img src="https://img.shields.io/badge/Instagram-0b0f19?style=flat-square&logo=instagram&logoColor=a78bfa" alt="Instagram" /></a>
 
