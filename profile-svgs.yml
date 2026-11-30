@@ -16,6 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Limpar arquivos soltos de uploads antigos
+        run: git rm -rf --ignore-unmatch header.svg stack.svg build_svgs.py profile-svgs.yml github LEIA-ME.txt
+
       - name: Gerar stack.svg e stats.svg
         run: python3 scripts/build_svgs.py
         env:
@@ -26,5 +29,5 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stack.svg assets/stats.svg
+          git add -A assets
           git diff --staged --quiet || (git commit -m "chore: atualiza SVGs do perfil" && git push)
