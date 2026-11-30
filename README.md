@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://mattmascarenhas.dev"><img src="./assets/header.svg" width="100%" alt="Matheus Mascarenhas — dev back-end pleno" /></a>
+<a href="https://mattmascarenhas.dev"><img src="./header.svg" width="100%" alt="Matheus Mascarenhas — dev back-end pleno" /></a>
 
 <br/>
 
@@ -19,10 +19,10 @@ Desenvolvedor **back-end pleno** com raízes em **C#, .NET, Java e JavaScript**.
 
 <div align="center">
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: Claude, Codex, Gemini, n8n · Docker, PostgreSQL, Supabase, SQL Server, Redis, RabbitMQ, Google Cloud · C#, .NET, Java, TypeScript, JavaScript, Node.js, Express, React, Vite, Tailwind, Git" />
+<img src="./stack.svg" width="100%" alt="Stack: Claude, Codex, Gemini, n8n · Docker, PostgreSQL, Supabase, SQL Server, Redis, RabbitMQ, Google Cloud · C#, .NET, Java, TypeScript, JavaScript, Node.js, Express, React, Vite, Tailwind, Git" />
 
 <br/><br/>
 
-<img src="./assets/stats.svg" width="100%" alt="Estatísticas do GitHub: atividade, linguagens e sequência de contribuições" />
+<img src="./stats.svg" width="100%" alt="Estatísticas do GitHub: atividade, linguagens e sequência de contribuições" />
 
 </div>

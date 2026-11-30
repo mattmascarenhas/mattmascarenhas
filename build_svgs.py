@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Gera assets/stack.svg e assets/stats.svg no mesmo estilo do assets/header.svg.
+"""Gera stack.svg e stats.svg (na raiz) no mesmo estilo do header.svg.
 
 Uso:
-  python scripts/build_svgs.py            # usa GITHUB_TOKEN e GITHUB_USER (Action)
-  python scripts/build_svgs.py --mock     # dados de exemplo, para pré-visualizar
+  python build_svgs.py            # usa GITHUB_TOKEN e GITHUB_USER (Action)
+  python build_svgs.py --mock     # dados de exemplo, para pré-visualizar
 """
 import json, os, sys, datetime, urllib.request
 from html import escape
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ASSETS = os.path.join(ROOT, "assets")
+ROOT = os.path.dirname(os.path.abspath(__file__))
+ASSETS = ROOT  # tudo na raiz do repositório
 W = 860
 SANS = "-apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif"
 MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
@@ -255,4 +255,4 @@ if __name__ == "__main__":
         data = fetch(os.environ.get("GITHUB_USER", "mattmascarenhas"), os.environ["GITHUB_TOKEN"])
     with open(os.path.join(ASSETS, "stats.svg"), "w") as f:
         f.write(build_stats(data))
-    print("ok: assets/stack.svg, assets/stats.svg")
+    print("ok: stack.svg, stats.svg")
