@@ -85,10 +85,10 @@
 
   <!-- status pill -->
   <g>
-    <rect x="32" y="30" width="196" height="28" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="32" y="30" width="152" height="28" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
     <circle class="pulse" cx="46" cy="44" r="4" fill="#22c55e"/>
     <circle cx="46" cy="44" r="4" fill="#22c55e"/>
-    <text x="58" y="48.5" class="mono" font-size="12" fill="#9ca3af">desenvolvendo com IA</text>
+    <text x="58" y="48.5" class="mono" font-size="12" fill="#9ca3af">dev back-end pleno</text>
   </g>
 
   <!-- name -->
@@ -97,7 +97,7 @@
   <!-- rotating subtitle -->
   <text x="32" y="168" class="mono" font-size="17" fill="#a78bfa">❯</text>
   <g class="mono" font-size="17" fill="#e5e7eb">
-    <text x="54" y="168" class="line l1">back-end developer · <tspan fill="#9ca3af">C# · .NET · TypeScript</tspan></text>
+    <text x="54" y="168" class="line l1">back-end pleno · <tspan fill="#9ca3af">C# · .NET · Java · JavaScript</tspan></text>
     <text x="54" y="168" class="line l2">integrações · <tspan fill="#9ca3af">agentes de IA · automações</tspan></text>
     <text x="54" y="168" class="line l3">docker · <tspan fill="#9ca3af">postgres · redis · rabbitmq</tspan></text>
   </g>
