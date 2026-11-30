@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" spreadMethod="repeat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#60a5fa"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.30"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="card"><rect width="860" height="230" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .orb { animation: drift 10s ease-in-out infinite alternate; }
+    @keyframes drift { from { transform: translate(0,0); } to { transform: translate(60px,-20px); } }
+    
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="860" height="230" fill="url(#bg)"/>
+    <rect width="860" height="230" fill="url(#dots)"/>
+    <circle class="orb" cx="90" cy="230" r="200" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="229" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="32.0" y="40" class="mono" font-size="11" letter-spacing="1.5" fill="#9ca3af">ATIVIDADE</text>
+  <rect x="32.0" y="49" width="28" height="2" rx="1" fill="url(#accent)"/>
+  <text x="32.0" y="84" class="mono" font-size="12.5" fill="#9ca3af">Commits (12 meses)</text>
+  <text x="279" y="84" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#e5e7eb">33</text>
+  <text x="32.0" y="113" class="mono" font-size="12.5" fill="#9ca3af">Pull requests</text>
+  <text x="279" y="113" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#e5e7eb">0</text>
+  <text x="32.0" y="142" class="mono" font-size="12.5" fill="#9ca3af">Issues</text>
+  <text x="279" y="142" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#e5e7eb">0</text>
+  <text x="32.0" y="171" class="mono" font-size="12.5" fill="#9ca3af">Estrelas</text>
+  <text x="279" y="171" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#e5e7eb">0</text>
+  <text x="32.0" y="200" class="mono" font-size="12.5" fill="#9ca3af">Repositórios</text>
+  <text x="279" y="200" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#e5e7eb">54</text>
+  <line x1="293" y1="34" x2="293" y2="196" stroke="#ffffff" stroke-opacity="0.07"/>
+  <line x1="567" y1="34" x2="567" y2="196" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="306.66666666666663" y="40" class="mono" font-size="11" letter-spacing="1.5" fill="#9ca3af">LINGUAGENS</text>
+  <rect x="306.66666666666663" y="49" width="28" height="2" rx="1" fill="url(#accent)"/>
+  <clipPath id="bar"><rect x="306.66666666666663" y="68" width="247" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="306.7" y="68" width="124.2" height="8" fill="#3178c6"/>
+    <rect x="430.4" y="68" width="44.9" height="8" fill="#7355dd"/>
+    <rect x="474.8" y="68" width="40.2" height="8" fill="#e34c26"/>
+    <rect x="514.5" y="68" width="30.5" height="8" fill="#f1e05a"/>
+    <rect x="544.5" y="68" width="7.8" height="8" fill="#663399"/>
+    <rect x="551.8" y="68" width="2.1" height="8" fill="#3572A5"/>
+  </g>
+  <circle cx="312" cy="100" r="4.5" fill="#3178c6"/>
+  <text x="323" y="104" class="mono" font-size="12" fill="#e5e7eb">TypeScript</text>
+  <text x="420" y="104" text-anchor="end" class="mono" font-size="11" fill="#6b7280">50%</text>
+  <circle cx="435" cy="100" r="4.5" fill="#7355dd"/>
+  <text x="446" y="104" class="mono" font-size="12" fill="#e5e7eb">C#</text>
+  <text x="543" y="104" text-anchor="end" class="mono" font-size="11" fill="#6b7280">18%</text>
+  <circle cx="312" cy="128" r="4.5" fill="#e34c26"/>
+  <text x="323" y="132" class="mono" font-size="12" fill="#e5e7eb">HTML</text>
+  <text x="420" y="132" text-anchor="end" class="mono" font-size="11" fill="#6b7280">16%</text>
+  <circle cx="435" cy="128" r="4.5" fill="#f1e05a"/>
+  <text x="446" y="132" class="mono" font-size="12" fill="#e5e7eb">JavaScript</text>
+  <text x="543" y="132" text-anchor="end" class="mono" font-size="11" fill="#6b7280">12%</text>
+  <circle cx="312" cy="156" r="4.5" fill="#663399"/>
+  <text x="323" y="160" class="mono" font-size="12" fill="#e5e7eb">CSS</text>
+  <text x="420" y="160" text-anchor="end" class="mono" font-size="11" fill="#6b7280">3%</text>
+  <circle cx="435" cy="156" r="4.5" fill="#3572A5"/>
+  <text x="446" y="160" class="mono" font-size="12" fill="#e5e7eb">Python</text>
+  <text x="543" y="160" text-anchor="end" class="mono" font-size="11" fill="#6b7280">1%</text>
+  <text x="581.3333333333333" y="40" class="mono" font-size="11" letter-spacing="1.5" fill="#9ca3af">SEQUÊNCIA</text>
+  <rect x="581.3333333333333" y="49" width="28" height="2" rx="1" fill="url(#accent)"/>
+  <circle cx="633" cy="128" r="46" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6"/>
+  <circle cx="633" cy="128" r="46" fill="none" stroke="url(#ring)" stroke-width="6" stroke-linecap="round" stroke-dasharray="237.0 999" transform="rotate(-90 633 128)">
+    <animate attributeName="stroke-dasharray" from="0 999" to="237.0 999" dur="1.4s" fill="freeze"/>
+  </circle>
+  <text x="633" y="134" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#e5e7eb">1</text>
+  <text x="633" y="152" text-anchor="middle" class="mono" font-size="10" fill="#9ca3af">dias</text>
+  <text x="701" y="104" class="mono" font-size="11" fill="#9ca3af">Contribuições</text>
+  <text x="701" y="126" class="sans" font-size="20" font-weight="800" fill="#e5e7eb">1.893</text>
+  <text x="701" y="154" class="mono" font-size="11" fill="#9ca3af">Maior sequência</text>
+  <text x="701" y="176" class="sans" font-size="20" font-weight="800" fill="#e5e7eb">19</text>
+  <text x="828" y="214" text-anchor="end" class="mono" font-size="9.5" fill="#4b5563">atualizado em 30/11/2026</text>
+
+</svg>
