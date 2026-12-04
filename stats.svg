@@ -80,12 +80,12 @@
   <circle cx="633" cy="128" r="46" fill="none" stroke="url(#ring)" stroke-width="6" stroke-linecap="round" stroke-dasharray="237.0 999" transform="rotate(-90 633 128)">
     <animate attributeName="stroke-dasharray" from="0 999" to="237.0 999" dur="1.4s" fill="freeze"/>
   </circle>
-  <text x="633" y="134" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#e5e7eb">3</text>
+  <text x="633" y="134" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#e5e7eb">5</text>
   <text x="633" y="152" text-anchor="middle" class="mono" font-size="10" fill="#9ca3af">dias</text>
   <text x="701" y="104" class="mono" font-size="11" fill="#9ca3af">Contribuições</text>
-  <text x="701" y="126" class="sans" font-size="20" font-weight="800" fill="#e5e7eb">1.967</text>
+  <text x="701" y="126" class="sans" font-size="20" font-weight="800" fill="#e5e7eb">2.535</text>
   <text x="701" y="154" class="mono" font-size="11" fill="#9ca3af">Maior sequência</text>
   <text x="701" y="176" class="sans" font-size="20" font-weight="800" fill="#e5e7eb">19</text>
-  <text x="828" y="214" text-anchor="end" class="mono" font-size="9.5" fill="#4b5563">atualizado em 03/12/2026</text>
+  <text x="828" y="214" text-anchor="end" class="mono" font-size="9.5" fill="#4b5563">atualizado em 04/12/2026</text>
 
 </svg>
